@@ -27,7 +27,7 @@ const Admin = () => {
   const deleteOrder = async (id) => {
     if (window.confirm("Are you sure you want to delete this order?")) {
       try {
-        const response = await fetch(`https://frontend-handcraft.vercel.app/api/orders/${id}`, {
+        const response = await fetch(`https://frontend-handcraft-ne42.vercel.app/api/orders/${id}`, {
           method: 'DELETE',
         });
         const result = await response.json();
