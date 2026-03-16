@@ -4,16 +4,16 @@ import { motion, AnimatePresence } from "framer-motion";
 
 // UniqueArticle
 
-import img1 from "../assets/boy-1.jpg";
-import img2 from "../assets/kd-7grl.jpg";
-import img3 from "../assets/e-grl1.jpg";
+import img1 from "../assets/im1.jpg";
+import img2 from "../assets/im2.jpg";
+import img3 from "../assets/kd-13.jpg";
 import img4 from "../assets/img21.jpg";
 import img5 from "../assets/img20.jpg";
 
 const slides = [
-  { url: img1, title: "Handmade Braslate for Girls" },
-  { url: img2, title: "Handmade Hair Pins" },
-  { url: img3, title: "Handmade Earrings" },
+  { url: img1, title: "Handmade Earrings" },
+  { url: img2, title: "Handmade Braslate for Girls" },
+  { url: img3, title: "Handmade Hair Pins" },
   { url: img4, title: "Handmade Braslates and necklaces for Boys" },
   { url: img5, title: "Handmade Hair Accessories" }
 ];
