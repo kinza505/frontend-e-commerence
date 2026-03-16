@@ -21,7 +21,7 @@ const Cart = () => {
         
         {cart.map((item) => (
           <div key={item.id} className="flex items-center gap-6 border-b py-6 border-gray-100">
-            <img src={item.image} className="w-24 h-24 object-cover rounded-xl" alt="" />
+            <img src={item.images} className="w-24 h-24 object-cover rounded-xl" alt="" />
             <div className="flex-1">
               <h3 className="font-bold text-xl text-gray-800">{item.name}</h3>
               <p className="text-gray-500">Qty: {item.quantity} x Rs. {item.price}</p>
