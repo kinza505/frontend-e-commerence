@@ -7,11 +7,11 @@ import { ScrollTrigger } from 'gsap/ScrollTrigger';
 gsap.registerPlugin(ScrollTrigger);
 
 const categories = [
-  { id: 1, title: "KIDS ARTICALS", img: "./src/assets/kd-11.jpg", url: "/kids", col: "lg:mt-24" },
-  { id: 2, title: "BOYS JEWELRY", img: "./src/assets/by-6.jpg", url: "/boys", col: "lg:mt-0" },
-  { id: 3, title: "HANDMADE WALLETS", img: "./src/assets/by-21.jpg", url: "/boys", col: "lg:mt-12 lg:scale-110 z-10" }, 
-  { id: 4, title: "GIRLS CHARM", img: "./src/assets/h-grl.jpg", url: "/girls", col: "lg:mt-0" },
-  { id: 5, title: "KIDS ARTICALS", img: "./src/assets/grlkd.jpg", url: "/kids", col: "lg:mt-24" },
+  { id: 1, title: "KIDS ARTICALS", img: "/assets/kd-10.jpg", url: "/kids", col: "lg:mt-24" },
+  { id: 2, title: "BOYS JEWELRY", img: "/assets/by-6.jpg", url: "/boys", col: "lg:mt-0" },
+  { id: 3, title: "HANDMADE WALLETS", img: "/assets/by-21.jpg", url: "/boys", col: "lg:mt-12 lg:scale-110 z-10" }, 
+  { id: 4, title: "GIRLS CHARM", img: "/assets/h-grl.jpg", url: "/girls", col: "lg:mt-0" },
+  { id: 5, title: "KIDS ARTICALS", img: "/assets/grlkd.jpg", url: "/kids", col: "lg:mt-24" },
 ];
 
 const CategoryCard = ({ item }) => {
