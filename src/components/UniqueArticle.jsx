@@ -3,15 +3,20 @@ import { useNavigate } from 'react-router-dom';
 import { gsap } from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 
+import img1 from '../assets/kd-10.jpg';
+import img2 from '../assets/by-6.jpg';
+import img3 from '../assets/by-21.jpg';
+import img4 from '../assets/h-grl.jpg';
+import img5 from '../assets/grlkd.jpg';
 // GSAP Plugins رجسٹر کریں
-gsap.registerPlugin(ScrollTrigger);
+gsap.registerPlugin(ScrollTrigger);   
 
 const categories = [
-  { id: 1, title: "KIDS ARTICALS", img: "/assets/kd-10.jpg", url: "/kids", col: "lg:mt-24" },
-  { id: 2, title: "BOYS JEWELRY", img: "/assets/by-6.jpg", url: "/boys", col: "lg:mt-0" },
-  { id: 3, title: "HANDMADE WALLETS", img: "/assets/by-21.jpg", url: "/boys", col: "lg:mt-12 lg:scale-110 z-10" }, 
-  { id: 4, title: "GIRLS CHARM", img: "/assets/h-grl.jpg", url: "/girls", col: "lg:mt-0" },
-  { id: 5, title: "KIDS ARTICALS", img: "/assets/grlkd.jpg", url: "/kids", col: "lg:mt-24" },
+  { id: 1, title: "KIDS ARTICALS", img: img1, url: "/kids", col: "lg:mt-24" },
+  { id: 2, title: "BOYS JEWELRY", img: img2, url: "/boys", col: "lg:mt-0" },
+  { id: 3, title: "HANDMADE WALLETS", img: img3, url: "/boys", col: "lg:mt-12 lg:scale-110 z-10" }, 
+  { id: 4, title: "GIRLS CHARM", img: img4, url: "/girls", col: "lg:mt-0" },
+  { id: 5, title: "KIDS ARTICALS", img: img5, url: "/kids", col: "lg:mt-24" },
 ];
 
 const CategoryCard = ({ item }) => {

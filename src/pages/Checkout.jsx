@@ -81,7 +81,7 @@ const handleSubmit = async (e) => {
         };
 
         try {
-            const response = await fetch('https://frontend-handcraft-ne42.vercel.app/api/orders', {
+            const response = await fetch('https://backend-handfcraft-n3i8.vercel.app/orders', {
                 method: 'POST',
                 headers: { 'Content-Type': 'application/json' },
                 body: JSON.stringify(orderData)
