@@ -5,7 +5,10 @@ const ProductCard = ({ product }) => {
   const navigate = useNavigate();
 
   return (
-    <div className="group bg-white rounded-2xl shadow-sm overflow-hidden border border-[#F5E6D3] transition-all duration-500 hover:shadow-xl">
+    <div 
+      onClick={() => navigate(`/product/${product.id}`)}
+      className="group bg-white rounded-2xl shadow-sm overflow-hidden border border-[#F5E6D3] transition-all duration-500 hover:shadow-xl cursor-pointer"
+    >
       <div className="relative h-80 overflow-hidden">
         <img 
           src={product.images} 
@@ -13,11 +16,10 @@ const ProductCard = ({ product }) => {
           className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" 
         />
 
-        {/* View Details Button slides up on hover */}
-        <div className="absolute inset-0 bg-black/20 flex items-end justify-center transition-opacity duration-300 opacity-0 group-hover:opacity-100">
+        {/* Optional: Button only for desktop */}
+        <div className="hidden sm:flex absolute inset-0 bg-black/20 items-end justify-center opacity-0 group-hover:opacity-100 transition">
           <button 
-            onClick={() => navigate(`/product/${product.id}`)}
-            className="w-full bg-[#8B5E3C] text-white py-4 font-bold tracking-widest uppercase text-sm transform translate-y-full transition-transform duration-500 group-hover:translate-y-0"
+            className="w-full bg-[#8B5E3C] text-white py-4 font-bold tracking-widest uppercase text-sm"
           >
             View Details
           </button>
